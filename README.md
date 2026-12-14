@@ -58,7 +58,6 @@ The application is built using Python and Streamlit, with PennyLane powering qua
 - Ask questions about quantum computing and machine learning.
 - Get explanations of concepts and algorithms.
 - Understand experiment results.
-- Use a locally running AI model through Ollama.
 - Run the assistant locally without relying on external AI APIs.
 
 ## Technology Stack
@@ -74,7 +73,7 @@ The application is built using Python and Streamlit, with PennyLane powering qua
 | Plotly | Interactive visualizations |
 | Matplotlib | Scientific plotting |
 | SciPy | Scientific computing |
-| Ollama | Local AI model integration |
+| Local AI model integration |
 
 ## Project Structure
 
@@ -144,14 +143,6 @@ Activate the environment:
 pip install -r requirements.txt
 ```
 
-If Ollama integration is included in your local project, install its Python package:
-
-```bash
-pip install ollama
-```
-
-Make sure `ollama` is also included in `requirements.txt`.
-
 ### 4. Run the Application
 
 Start the Streamlit application:
@@ -165,40 +156,6 @@ The application will open in your browser, usually at:
 ```text
 http://localhost:8501
 ```
-
-## Running Q-Bot with Ollama
-
-QLEARNER can integrate Ollama to run an AI learning assistant locally.
-
-### 1. Install Ollama
-
-Download and install Ollama for Windows:
-
-https://ollama.com/download/windows
-
-### 2. Download a Model
-
-For example, download the Llama 3.2 3B model:
-
-```bash
-ollama run llama3.2:3b
-```
-
-For systems with limited memory, a smaller model can be used:
-
-```bash
-ollama run llama3.2:1b
-```
-
-### 3. Start QLEARNER
-
-Keep Ollama running in the background and launch the Streamlit application in your project environment:
-
-```powershell
-python -m streamlit run app.py
-```
-
-Q-Bot communicates with the locally running Ollama service. The model must be downloaded before it can be used offline.
 
 ## How to Use
 
@@ -228,7 +185,6 @@ Through QLEARNER, users can:
 
 - Quantum circuits are simulated using software; the application does not automatically execute experiments on real quantum hardware.
 - Model performance depends on the selected dataset, parameters, and simulation settings.
-- Q-Bot requires Ollama and a downloaded local model when using the Ollama integration.
 - Some quantum simulations may take longer depending on circuit size and system resources.
 
 ## Future Improvements

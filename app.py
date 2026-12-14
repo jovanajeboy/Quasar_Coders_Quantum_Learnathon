@@ -43,7 +43,7 @@ def experiment_intro(experiment_id, title, explanation, steps):
             border-radius: 18px;
             border: 1px solid #7565C5;
         ">
-            <h2 style="color:#FFFFFF;">🧒 Let's understand this first!</h2>
+            <h2 style="color:#FFFFFF;"> Let's understand this first!</h2>
             <h3 style="color:#BDB0FF;">{title}</h3>
             <p style="font-size:17px;color:#F0EEFF;">
                 {explanation}
@@ -53,7 +53,7 @@ def experiment_intro(experiment_id, title, explanation, steps):
         unsafe_allow_html=True
     )
 
-    st.markdown("### 🔬 What are we going to do?")
+    st.markdown("###  What are we going to do?")
 
     for index, step in enumerate(steps, start=1):
         st.markdown(f"**{index}.** {step}")
@@ -63,7 +63,7 @@ def experiment_intro(experiment_id, title, explanation, steps):
         return True
 
     if st.button(
-        "🚀 Go ahead, let's try it!",
+        " Go ahead, let's try it!",
         key=f"{experiment_id}_go_ahead",
         width="stretch"
     ):
@@ -343,7 +343,7 @@ elif page == "Dataset Generator":
 
     if not experiment_intro(
         "dataset_generator",
-        "Make your own dot puzzle 🎨",
+        "Make your own dot puzzle ",
         "Think of a page full of red and blue dots. We will create those dots for the computer to learn from. Some patterns are easy, and some are twisty like a roller coaster!",
         [
             "Choose the kind of dot pattern.",
@@ -354,7 +354,7 @@ elif page == "Dataset Generator":
     ):
         st.stop()
 
-    st.title("🎨 Dataset Generator")
+    st.title(" Dataset Generator")
 
     st.write(
         "Generate and visualize binary classification datasets."
@@ -545,12 +545,12 @@ elif page == "Dataset Generator":
 
 elif page == "Classical vs Quantum":
 
-    st.title("⚖️ Classical vs Quantum")
+    st.title("Classical vs Quantum")
     st.caption("Two approaches. One dataset. Let's see how they learn.")
 
     if not experiment_intro(
         "classical_quantum",
-        "Two detectives solving the same puzzle 🕵️",
+        "Two detectives solving the same puzzle ",
         "Imagine two friends sorting red and blue marbles. One uses a familiar sorting trick; the other uses a quantum-inspired way to compare patterns. We will give both the same dots and compare their answers.",
         [
             "Choose a dataset in Dataset Generator.",
@@ -571,7 +571,7 @@ elif page == "Classical vs Quantum":
 
     st.info(f"Current dataset: **{dataset_name}** · {len(X)} samples")
 
-    if st.button("🚀 Train Both Models", type="primary",
+    if st.button(" Train Both Models", type="primary",
                  width="stretch", key="train_both_models_button"):
         try:
             with st.spinner("Training classical SVM..."):
@@ -671,12 +671,12 @@ elif page == "Classical vs Quantum":
 
 elif page == "Quantum Kernel":
 
-    st.title("🧬 Quantum Kernel Explorer")
+    st.title("Quantum Kernel Explorer")
     st.caption("A different way to measure how similar two data points are.")
 
     if not experiment_intro(
         "quantum_kernel",
-        "The pattern detective 🔎",
+        "The pattern detective ",
         "Imagine you have two puzzle pieces. A quantum kernel gives us a way to compare how alike two data points look after a quantum circuit transforms them. The similarity scores help an SVM draw a dividing line.",
         [
             "Take the dataset you created.",
@@ -693,7 +693,7 @@ elif page == "Quantum Kernel":
 
     X, y = st.session_state["X"], st.session_state["y"]
     st.write(f"Dataset: **{st.session_state.get('dataset_name', 'Current dataset')}**")
-    if st.button("✨ Run Quantum Kernel Experiment", type="primary",
+    if st.button("Run Quantum Kernel Experiment", type="primary",
                  width="stretch", key="run_quantum_kernel_experiment"):
         try:
             with st.spinner("Mapping data into quantum states and training the model..."):
@@ -723,7 +723,7 @@ elif page == "VQC Simulator":
 
     if not experiment_intro(
         "vqc",
-        "A tiny quantum learner 🧠",
+        "A tiny quantum learner ",
         "Imagine a student who tries a question, checks the answer, and learns from mistakes. A variational quantum classifier does something similar: it adjusts circuit knobs to improve its predictions.",
         [
             "Choose how many learning rounds to run.",
@@ -1180,7 +1180,7 @@ elif page == "Barren Plateau Lab":
 
     if not experiment_intro(
         "barren_plateau",
-        "Why can learning get stuck? 🏔️",
+        "Why can learning get stuck? ",
         "Imagine walking across a huge flat field. If the ground is almost flat, it is hard to know which direction goes downhill. In quantum training, tiny gradients can make it difficult for the optimizer to improve the circuit.",
         [
             "Choose the number of qubits and random circuit samples.",
@@ -1529,7 +1529,7 @@ elif page == "Q-Bot Learning Buddy":
         <div style="background:linear-gradient(115deg,#30215F,#17445A);
         border:1px solid #6659A8;border-radius:18px;padding:20px 22px;margin-bottom:16px;">
           <div style="font-size:12px;letter-spacing:2px;color:#C7BBFF;font-weight:800;">YOUR FRIENDLY LAB COMPANION</div>
-          <div style="font-size:25px;font-weight:800;color:#FFFFFF;margin:5px 0;">Big quantum ideas, made smaller ✨</div>
+          <div style="font-size:25px;font-weight:800;color:#FFFFFF;margin:5px 0;">Big quantum ideas, made smaller </div>
           <div style="color:#E4E4F8;">Ask a question, explore an idea, or ask Q-Bot to explain the results you've generated in this session.</div>
         </div>
         """,
@@ -1576,7 +1576,7 @@ elif page == "Q-Bot Learning Buddy":
         )
 
         if any(term in q for term in ["hello", "hi", "hey", "good morning", "good evening"]):
-            return ("Hey, scientist! 👋 I'm Q-Bot. I work offline, so you don't need API credits. "
+            return ("Hey, scientist! I'm Q-Bot. I work offline, so you don't need API credits. "
                     "Ask me about qubits, quantum gates, kernels, VQCs, accuracy, circuits, "
                     "optimization, or the results you've run in this app.")
 
@@ -1612,7 +1612,7 @@ elif page == "Q-Bot Learning Buddy":
             return "\n\n".join(parts)
 
         if any(term in q for term in ["quiz", "test me", "question me", "practice question"]):
-            return ("🎯 **Mini quiz!**\n\n"
+            return (" **Mini quiz!**\n\n"
                     "A normal computer bit stores either 0 or 1. What is special about a qubit?\n\n"
                     "A. It can be prepared in a quantum superposition of 0 and 1.\n"
                     "B. It is always both ordinary 0 and ordinary 1.\n"
@@ -1736,13 +1736,13 @@ elif page == "Q-Bot Learning Buddy":
         st.session_state["qbot_messages"] = [{
             "role": "assistant",
             "content": (
-                "Hi, I'm Q-Bot! 🌟 I'm your offline quantum learning buddy. "
+                "Hi, I'm Q-Bot!  I'm your offline quantum learning buddy. "
                 "No API credits needed. Ask me a question or choose a suggestion below. "
                 "I'll explain the idea simply first, then add the science."
             )
         }]
 
-    with st.expander("🧠 What can Q-Bot help with?", expanded=True):
+    with st.expander(" What can Q-Bot help with?", expanded=True):
         help_cols = st.columns(2)
         with help_cols[0]:
             st.markdown("- Qubits and superposition\n- Entanglement and quantum gates\n- Quantum kernels and fidelity")
@@ -1761,7 +1761,7 @@ elif page == "Q-Bot Learning Buddy":
         st.session_state["qbot_messages"].append({"role": "assistant", "content": answer})
         st.rerun()
 
-    st.markdown("#### ✨ Try asking")
+    st.markdown("####  Try asking")
     suggestions = [
         "Explain quantum superposition like I'm 7",
         "Compare my model accuracy",
@@ -1777,7 +1777,7 @@ elif page == "Q-Bot Learning Buddy":
                 st.session_state["qbot_messages"].append({"role": "assistant", "content": answer})
                 st.rerun()
 
-    if st.button("🧹 Clear chat", key="clear_qbot_chat", width="content"):
+    if st.button("Clear chat", key="clear_qbot_chat", width="content"):
         st.session_state["qbot_messages"] = []
         st.rerun()
 

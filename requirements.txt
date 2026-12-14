@@ -1,0 +1,9 @@
+
+streamlit
+pennylane
+scikit-learn
+numpy
+pandas
+plotly
+matplotlib
+scipy
